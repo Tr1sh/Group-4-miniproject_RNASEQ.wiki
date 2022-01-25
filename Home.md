@@ -1,1 +1,1 @@
-Home
+Welcome to the Group-4-miniproject_RNASEQ wiki!
